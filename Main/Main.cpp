@@ -1,4 +1,6 @@
 #include <iostream>
+using namespace std;
+
 
 /*
 int main()
@@ -260,7 +262,7 @@ int main()
 
 
 
- ¸
+ 
 	std::cout << "\n\n\n\n\n\n";
 	return 0;
 }
