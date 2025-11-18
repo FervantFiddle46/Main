@@ -3,6 +3,12 @@ using namespace std;
 
 
 /*
+
+
+
+Калькулятор:
+
+
 int main()
 {
 	setlocale(LC_ALL, "ru");
@@ -143,6 +149,79 @@ int main()
 
 	return 0;
 }
+
+
+
+
+Пирамида из звёздочек:
+
+
+	char a = '*';
+	int len = 1;
+
+	for (int d = 0; d < 8; d++)
+	{
+
+		for (int i = 0; i < len; i++)
+		{
+			std::cout << a;
+
+		}
+		len += 2;
+		std::cout << "\n";
+
+	}
+
+	
+
+
+
+
+
+
+	Массив-цикл:
+
+
+	const int size = 10;
+	int kirill[size];
+	 =
+	int a[size] = 0; Все нулями
+	int a{};
+
+	for (int i = 0; i < size; i++)
+	{
+		kirill[i] = i + 1;
+		std::cout << kirill[i] << " ";
+	}
+
+	std::cout << "\n\n";
+
+	for (int i = size - 1; i >= 0; i--)
+	{
+		std::cout << kirill[i] << " ";
+	}
+
+
+
+
+
+
+
+	Пользователь заполняет ячейки:
+
+	const int size = 6;
+	int kirill[size]{};
+	int ch = 0;
+	for (int i = 0; i < size; i++)
+	{
+		cin >> kirill[i];
+		ch = ch + kirill[i];
+	}
+	for (int i = 0; i < size; i++)
+	{
+		cout << kirill[i] << " ";
+	}
+	cout << ch;
 */
 
 /*
@@ -214,55 +293,29 @@ int main()
 int main()
 {
 	setlocale(LC_ALL, "ru");
-
-	/*
-	char a = '*';
-	int len = 1;
-	
-	for (int d = 0; d < 8; d++)
-	{
-
-		for (int i = 0; i < len; i++)
-		{
-			std::cout << a;
-
-		}
-		len += 2;
-		std::cout << "\n";
-
-	}
-	*/
+	srand(time(NULL));
 
 
-	const int size = 10;
-	int kirill[size];
-	/* = 
-	int a = 0; Все нулями
-	int a{};
-	*/
+	int a;
+	a = rand() % 1000;
+ 
+	const int size = 6;
+	int kirill[size]{};
+	int ch = 0;
 	for (int i = 0; i < size; i++)
 	{
-		kirill[i] = i + 1;
-		std::cout << kirill[i] << " ";
+		kirill[i] = rand() % 100 + 1;
+		ch = ch + kirill[i];
 	}
-	
-	std::cout << "\n\n";
-
-	for (int i = size - 1; i >= 0; i--)
+	for (int i = 0; i < size; i++)
 	{
-		std::cout << kirill[i] << " ";
+		cout << kirill[i] << " ";
 	}
+	cout << ch;
 
 
 
-
-
-
-
-
-
-
- 
 	std::cout << "\n\n\n\n\n\n";
+	system("pause");
 	return 0;
 }
